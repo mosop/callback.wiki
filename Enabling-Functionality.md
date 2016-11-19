@@ -1,0 +1,27 @@
+## Callback.enable and callback!
+
+`Callback.enable` defines a callback! macro method into a specified class. The macro method enables the class to define callback groups.
+
+```crystal
+require "callback"
+
+Callback.enable Reference
+
+class MyClass
+  callback!
+end
+```
+
+You can also limit the scope that enables classes.
+
+```
+class MyClass
+  Callback.enable MyClass
+
+  callback!
+end
+
+class AnotherClass
+  callback! # raises a compile error
+end
+```
