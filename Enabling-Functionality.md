@@ -17,7 +17,6 @@ You can also limit the scope.
 ```crystal
 class MyClass
   Callback.enable MyClass
-
   callback!
 end
 
