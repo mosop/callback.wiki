@@ -1,4 +1,4 @@
-A callback group is a named set of procs. To define a callback group, call `define_callback_group`:
+A callback group is a named set of callbacks. To define a callback group, call `define_callback_group`:
 
 ```crystal
 class Record
