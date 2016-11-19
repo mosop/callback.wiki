@@ -1,0 +1,20 @@
+Passing the `:namespace` argument, you can use the callback features in your own namespace.
+
+```crystal
+require "callback"
+Callback.enable Reference, namespace: "my"
+
+class MyClass
+  my_callback!
+  define_my_callback_group :group
+
+  before_my :group do
+    # ...
+  end
+
+  def foo
+    run_my_callbacks :group do
+    end
+  end
+end
+```
