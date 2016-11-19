@@ -15,6 +15,8 @@ end
 You can also limit the scope.
 
 ```crystal
+require "callback"
+
 class MyClass
   Callback.enable MyClass
   callback!
