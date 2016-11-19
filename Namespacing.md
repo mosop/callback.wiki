@@ -1,4 +1,4 @@
-Passing the `:namespace` argument, you can use the callback features in your own namespace.
+Passing the `:namespace` argument to Callback.enable, you can use the callback features in your own namespace.
 
 ```crystal
 require "callback"
