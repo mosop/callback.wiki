@@ -49,7 +49,7 @@ after
 
 ## Accessing an Instance in Callbacks
 
-You can access a T instance with the first argument in callbacks.
+You can access a T instance by the first argument in callbacks.
 
 ```crystal
 require "callback"
