@@ -12,9 +12,9 @@ class MyClass
 end
 ```
 
-You can also limit the scope that enables classes.
+You can also limit the scope.
 
-```
+```crystal
 class MyClass
   Callback.enable MyClass
 
