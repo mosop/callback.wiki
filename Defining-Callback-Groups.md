@@ -6,5 +6,5 @@ class Record
   define_callback_group :save
 end
 
-Record.callback_groups # => a Record::CallbackGroup instance
+Record.callback_groups["save"] # => a Record::CallbackGroup instance
 ```
