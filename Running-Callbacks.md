@@ -18,11 +18,11 @@ class Record
     puts "before"
   end
 
-  before :around do
+  around :save do
     puts "around"
   end
   
-  before :after do
+  after :save do
     puts "after"
   end
 
