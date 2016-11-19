@@ -1,6 +1,6 @@
 ## Callback.enable and callback!
 
-`Callback.enable` defines a `callback!` macro method into a specified class. The callback! method enables the class to use the Crystal Callback features.
+`Callback.enable` defines a `callback!` macro method into a specified class. The callback! method enables the class to use the callback features.
 
 ```crystal
 require "callback"
