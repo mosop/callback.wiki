@@ -32,6 +32,9 @@ class Record
     end
   end
 end
+
+rec = Record.new
+rec.save
 ```
 
 This prints:
@@ -44,8 +47,39 @@ around
 after
 ```
 
-## Accessing an Instance in Procs
+## Accessing an Instance in Callbacks
 
+You can access a T instance with the first argument in callbacks.
 
+```crystal
+require "callback"
+Callback.enable Reference
 
- 
+class Record
+  callback!
+  define_callback_group :save
+
+  before :save do |o|
+    o.validate
+  end
+
+  def validate
+    puts "validate"
+  end
+
+  def save
+    run_callbacks :save do
+      puts "save"
+    end
+  end
+end
+
+rec = Record.new
+rec.save
+```
+
+This prints:
+
+```
+validate
+```
