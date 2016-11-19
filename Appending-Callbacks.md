@@ -2,7 +2,7 @@ A callback is a Proc(T, Nil) object and invoked in the `T#run_callbacks` method.
 
 An appender is a method for appending callbacks to callback groups.
 
-An appender has one of the following names:
+There are the 3 types of appender:
 
 * before
 * around
