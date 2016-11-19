@@ -1,3 +1,4 @@
 * [[Enabling Features]]
 * [[Defining Callback Groups]]
-* [[Appending and Running Callbacks]]
+* [[Appending Callbacks]]
+* [[Running Callbacks]]
