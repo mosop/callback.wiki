@@ -2,3 +2,4 @@
 * [[Defining Callback Groups]]
 * [[Appending Callbacks]]
 * [[Running Callbacks]]
+* [[Namespacing]]
