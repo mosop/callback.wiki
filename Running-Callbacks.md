@@ -1,4 +1,4 @@
-T#run_callbacks yields a passed block with invoking appended callbacks. yielding a block and invoking callbacks are processed in the following order.
+T#run_callbacks yields a passed block with invoking appended callbacks. Yielding a block and invoking callbacks are processed in the following order.
 
 1. invoking callbacks appended by a before appender
 1. invoking callbacks appended by an around appender
