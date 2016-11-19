@@ -2,13 +2,13 @@ A callback is a Proc(T, Nil) object and invoked in the `T#run_callbacks` method.
 
 An appender is a method for appending callbacks to callback groups.
 
-An appender is one of the following periods:
+An appender has one of the following names:
 
 * before
 * around
 * after
 
-The periods mean when appended callbacks are invoked in T#run_callbacks.
+The names mean periods. The periods indicate when appended callbacks are invoked in T#run_callbacks.
 
 ```crystal
 require "callback"
