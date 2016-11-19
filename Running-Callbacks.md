@@ -27,7 +27,7 @@ class Record
   end
 
   def save
-    run_callbacks do
+    run_callbacks :save do
       puts "yield"
     end
   end
