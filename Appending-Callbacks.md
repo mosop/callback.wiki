@@ -24,3 +24,31 @@ class Record
   }
 end
 ```
+
+## Passing Blocks
+
+You can also pass blocks to appenders instead procs. By passing a block, you don't need to explicity specify types.
+
+```crystal
+require "callback"
+Callback.enable Reference
+
+class Record
+  callback!
+  define_callback_group :save
+
+  before :save do |o|
+    # ...
+    nil
+  end
+
+  before :save do # an argument is not required.
+    # ...
+    nil
+  end
+
+  before :save do
+    # nil is not required.
+  end
+end
+```
