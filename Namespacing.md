@@ -12,8 +12,9 @@ class MyClass
     # ...
   end
 
-  def foo
+  def invoke
     run_my_callbacks :group do
+      # ...
     end
   end
 end
