@@ -27,7 +27,7 @@ end
 
 ## Passing Blocks
 
-You can also pass blocks to appenders instead procs. By passing a block, you don't need to explicitly specify types.
+You can also pass blocks to appenders instead procs. By passing a block, you don't need to explicitly specify an argument and a return value.
 
 ```crystal
 require "callback"
