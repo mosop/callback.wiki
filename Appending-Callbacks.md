@@ -48,7 +48,7 @@ class Record
   end
 
   before :save do
-    # nil is not required.
+    # nil is not required too.
   end
 end
 ```
