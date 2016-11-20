@@ -23,7 +23,6 @@ Record.new.save # => ":)"
 run_callbacks also stores all values returned from callbacks.
 
 ```crystal
-```crystal
 require "callback"
 Callback.enable Reference
 
