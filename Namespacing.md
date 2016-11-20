@@ -8,7 +8,7 @@ class MyClass
   my_callback!
   define_my_callback_group :group
 
-  before_my :group do
+  before_my_group do
     # ...
   end
 
