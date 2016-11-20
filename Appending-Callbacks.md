@@ -28,7 +28,7 @@ end
 
 ## Passing Blocks
 
-You can also pass blocks to appenders instead procs. If a result type of a callback type is Nil, you don't need to explicitly specify a return value.
+You can also pass blocks to appenders instead procs. If a result type of a callback is Nil, you don't need to explicitly specify a return value.
 
 ```crystal
 require "callback"
