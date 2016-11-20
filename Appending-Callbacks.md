@@ -1,4 +1,4 @@
-A callback is a Proc(T, Nil) object and invoked in the `T#run_callbacks` method. To set a callback  to be invoked, append the callback into a callback group using *appenders*.
+A callback is a Proc object and invoked in the `T#run_callbacks` method. To set a callback  to be invoked, append the callback into a callback group using *appenders*.
 
 An appender is a method for appending callbacks to callback groups.
 
@@ -8,7 +8,7 @@ An appender is one of:
 * around
 * after
 
-The names mean periods. The periods indicate when appended callbacks are invoked in T#run_callbacks.
+The names mean phases. The phases indicate when appended callbacks are invoked in T#run_callbacks.
 
 ```crystal
 require "callback"
@@ -27,7 +27,7 @@ end
 
 ## Passing Blocks
 
-You can also pass blocks to appenders instead procs. By passing a block, you don't need to explicitly specify an argument and a return value.
+You can also pass blocks to appenders instead procs. If a result type of a callback type is Nil, you don't need to explicitly specify a return value.
 
 ```crystal
 require "callback"
@@ -39,16 +39,11 @@ class Record
 
   before :save do |o|
     # ...
-    nil
+    nil # works.
   end
 
-  before :save do # an argument is not required.
-    # ...
-    nil
-  end
-
-  before :save do
-    # nil is not required too.
+  before :save do |o|
+    # also works.
   end
 end
 ```
