@@ -46,7 +46,7 @@ class Record
 
   def validate
     run_callbacks :validate do |results|
-      results.all? ? ":)" : ":P"
+      results.values.all? ? ":)" : ":P"
     end
   end
 end
