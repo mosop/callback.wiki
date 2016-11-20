@@ -1,6 +1,6 @@
 Each callback group has a callback type. A callback type is Proc(T, Nil) as default. T is a class that defines a corresponding callback group.
 
-To specify your own callback type, use the `proc_type` argument:
+To specify a custom type, use the `proc_type` argument:
 
 ```crystal
 define_callback_group :group, proc_type: Proc(Int32, String)
