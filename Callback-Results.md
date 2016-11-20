@@ -28,7 +28,7 @@ Callback.enable Reference
 
 class Record
   callback!
-  define_callback_group :validate, Proc(Bool)
+  define_callback_group :validate, proc_type: Proc(Bool)
 
   getter name : String
   getter email : String?
