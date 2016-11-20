@@ -7,6 +7,7 @@ An appender is one of:
 * before
 * around
 * after
+* on
 
 The names mean phases. The phases indicate when appended callbacks are invoked in T#run_callbacks.
 
@@ -18,7 +19,7 @@ class Record
   callback!
   define_callback_group :save
 
-  before :save, ->(o : Record) {
+  before_save, ->(o : Record) {
     # ...
     nil
   }
@@ -37,12 +38,12 @@ class Record
   callback!
   define_callback_group :save
 
-  before :save do |o|
+  before_save do |o|
     # ...
     nil # works.
   end
 
-  before :save do |o|
+  before_save do |o|
     # also works.
   end
 end
