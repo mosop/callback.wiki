@@ -65,7 +65,7 @@ class Record
   callback!
   define_callback_group :save
 
-  before :save do |o|
+  before_save do |o|
     o.validate
   end
 
