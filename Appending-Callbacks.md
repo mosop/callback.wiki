@@ -28,7 +28,7 @@ end
 
 ## Passing Blocks
 
-You can also pass blocks to appenders instead procs. If a result type of a callback is Nil, you don't need to explicitly specify a return value.
+You can also pass blocks to appenders instead procs. You can omit variables from an argument list. And you can leave out a return value if a result type of a callback is Nil.
 
 ```crystal
 require "callback"
@@ -42,8 +42,13 @@ class Record
     nil # works
   end
 
+  # arguments are not needed.
+  before_save do
+    nil
+  end
+
+  # nil is not needed too.
   before_save do |o|
-    # also works
   end
 end
 ```
