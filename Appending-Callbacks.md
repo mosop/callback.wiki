@@ -40,11 +40,11 @@ class Record
 
   before_save do |o|
     # ...
-    nil # works.
+    nil # works
   end
 
   before_save do |o|
-    # also works.
+    # also works
   end
 end
 ```
