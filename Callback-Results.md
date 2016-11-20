@@ -1,0 +1,61 @@
+[WIP]
+
+run_callbacks returns a result value returned from a yielded block.
+
+```crystal
+require "callback"
+Callback.enable Reference
+
+class Record
+  callback!
+  define_callback_group :save
+
+  def save
+    run_callbacks :save do
+      ":)"
+    end
+  end
+end
+
+Record.new.save # => ":)"
+```
+
+run_callbacks also stores all values returned from callbacks.
+
+```crystal
+```crystal
+require "callback"
+Callback.enable Reference
+
+class Record
+  callback!
+  define_callback_group :validate, Proc(Bool)
+
+  getter name : String
+  getter email : String?
+
+  def initialize(@name, @email)
+  end
+
+  on_validate :mosop? do |o|
+    o.name == "mosop"
+  end
+
+  on_validate do |o|
+    !o.email.nil?
+  end
+
+  def validate
+    run_callbacks :validate do
+      ":P"
+    end
+  end
+end
+
+rec = Record.new(name: "mosop")
+rec.validate # => ":P"
+results = rec.callback_results_for(:save)
+results.values # => [true, false]
+results[:mosop?] # => true
+```
+
