@@ -1,5 +1,3 @@
-[WIP]
-
 ```crystal
 require "callback"
 Callback.enable Reference
