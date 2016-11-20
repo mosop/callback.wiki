@@ -6,9 +6,9 @@ Callback.enable Reference
 
 class Record
   callback!
-  define_callback_group :save
+  define_callback_group :validate
 
-  before_save :smiley do
+  after_validate :smiley do
     puts ":)"
   end
 end
