@@ -4,6 +4,6 @@
 * [[Appending Callbacks]]
 * [[Running Callbacks]]
 * [[Naming Callbacks]]
-* [[Collecting Callback Results]]
+* [[Callback Results]]
 * [[Inheriting Callbacks]]
 * [[Namespacing]]
