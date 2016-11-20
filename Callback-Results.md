@@ -53,7 +53,7 @@ end
 
 rec = Record.new(name: "mosop")
 rec.validate # => ":P"
-results = rec.callback_results_for(:save)
+results = rec.callback_results_for_save
 results.values # => [true, false]
 results[:mosop?] # => true
 ```
