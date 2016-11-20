@@ -1,10 +1,11 @@
-T#run_callbacks yields a passed block with invoking appended callbacks. Yielding a block and invoking callbacks are processed in the following order.
+T#run_callbacks yields a passed block with invoking callbacks. Yielding a block and invoking callbacks are processed in the following phase order:
 
-1. invoking callbacks appended by a before appender
-1. invoking callbacks appended by an around appender
+1. before
+1. around
+1. on
 1. yielding a block
-1. invoking callbacks appended by an around appender
-1. invoking callbacks appended by an after appender
+1. around
+1. after
  
 ```crystal
 require "callback"
