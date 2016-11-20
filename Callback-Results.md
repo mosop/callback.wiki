@@ -33,7 +33,7 @@ class Record
   getter name : String
   getter email : String?
 
-  def initialize(@name, @email)
+  def initialize(@name, @email = nil)
   end
 
   on_validate :mosop? do |o|
