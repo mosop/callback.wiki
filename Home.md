@@ -3,5 +3,6 @@
 * [[Specifing Callback Types]]
 * [[Appending Callbacks]]
 * [[Running Callbacks]]
+* [[Collecting Callback Results]]
 * [[Inheriting Callbacks]]
 * [[Namespacing]]
