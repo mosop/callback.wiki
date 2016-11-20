@@ -8,10 +8,14 @@ class Record
   callback!
   define_callback_group :validate
 
-  after_validate :smiley do
+  after_validate :smiley do |rec|
+    rec.smile
+  end
+
+  def smile
     puts ":)"
   end
 end
 
-Record.callbacks_for(:vaidate)["smiley"].call # => ":)"
+Record.callbacks_for(:vaidate)["smiley"].call(Record.new) # => ":)"
 ```
