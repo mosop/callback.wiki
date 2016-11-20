@@ -19,7 +19,7 @@ class Record
   callback!
   define_callback_group :save
 
-  before_save, ->(o : Record) {
+  before_save ->(o : Record) {
     # ...
     nil
   }
