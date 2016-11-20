@@ -8,13 +8,13 @@ class Super
   callback!
   define_callback_group :super
 
-  before :super do
+  before_super do
     puts "super"
   end
 end
 
 class Sub < Super
-  before :super do
+  before_super do
     "super in sub"
   end
 end
