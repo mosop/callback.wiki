@@ -19,8 +19,8 @@ class Sub < Super
   end
 end
 
-Super.new.run_callbacks :super {}
-Sub.new.run_callbacks :super {}
+Super.new.run_callbacks_for_super {}
+Sub.new.run_callbacks_for_super {}
 ```
 
 This prints:
