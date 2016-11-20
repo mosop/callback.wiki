@@ -39,16 +39,19 @@ class Record
   define_callback_group :save
 
   before_save do |o|
-    nil # works
+    # ...
+    nil
   end
 
   # arguments are not needed.
   before_save do
+    # ...
     nil
   end
 
   # nil is not needed too.
-  before_save do |o|
+  before_save do
+    # ...
   end
 end
 ```
