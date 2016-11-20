@@ -7,4 +7,4 @@
 * [[Callback Results]]
 * [[Inheriting Callbacks]]
 * [[Namespacing]]
-* [[Macro Methods vs Runtime Methods]]
+* [[Macro vs Runtime]]
