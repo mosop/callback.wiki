@@ -8,7 +8,7 @@ class Record
   callback!
   define_callback_group :save
 
-  before_save :smiley
+  before_save :smiley do
     puts ":)"
   end
 end
