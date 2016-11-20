@@ -1,6 +1,6 @@
 A callback is a Proc object and invoked in the `T#run_callbacks` method. To set a callback  to be invoked, append the callback into a callback group using *appenders*.
 
-An appender is a method for appending callbacks into callback groups.
+An appender is a method for appending callbacks to callback groups.
 
 An appender is one of:
 
