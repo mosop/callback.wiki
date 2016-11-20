@@ -19,12 +19,14 @@ class Sub < Super
   end
 end
 
+Super.new.run_callbacks :super {}
 Sub.new.run_callbacks :super {}
 ```
 
 This prints:
 
 ```
+super
 super
 super in sub
 ```
