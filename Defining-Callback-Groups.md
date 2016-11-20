@@ -20,4 +20,4 @@ To specify your own callback type, use the `proc_type` argument:
 define_callback_group :group, proc_type: Proc(Int32, String)
 ```
 
-This defines a callback type as Proc(T, Int32, String). The first variable type is always T.
+This defines a callback type as Proc(T, Int32, String). The first type is always T.
