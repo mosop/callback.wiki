@@ -1,5 +1,6 @@
 * [[Enabling Features]]
 * [[Defining Callback Groups]]
+* [[Specifing Callback Types]]
 * [[Appending Callbacks]]
 * [[Running Callbacks]]
 * [[Inheriting Callbacks]]
