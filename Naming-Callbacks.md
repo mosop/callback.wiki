@@ -15,5 +15,5 @@ class Record
   end
 end
 
-Record.callbacks_for(:vaidate)["smiley"].call(Record.new) # => ":)"
+Record.callbacks_for(:vaidate)[:smiley].call(Record.new) # => ":)"
 ```
