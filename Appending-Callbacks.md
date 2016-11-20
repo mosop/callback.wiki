@@ -39,7 +39,6 @@ class Record
   define_callback_group :save
 
   before_save do |o|
-    # ...
     nil # works
   end
 
