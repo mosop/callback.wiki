@@ -13,5 +13,5 @@ class Record
   end
 end
 
-Record.callbacks_for(:save)["smiley"].yield # => ":)"
+Record.callbacks_for(:vaidate)["smiley"].yield # => ":)"
 ```
