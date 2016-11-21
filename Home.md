@@ -7,4 +7,4 @@
 * [[Callback Results]]
 * [[Inheriting Callbacks]]
 * [[Namespacing]]
-* [[Method Name - Specific vs Generic]]
+* [[API - Specific vs Generic]]
