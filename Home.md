@@ -7,4 +7,4 @@
 * [[Callback Results]]
 * [[Inheriting Callbacks]]
 * [[Namespacing]]
-* [[Macro vs Runtime]]
+* [[Group Name: Specific vs Generic]]
