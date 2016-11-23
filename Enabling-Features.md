@@ -1,28 +1,9 @@
-## Callback.enable and callback!
-
-`Callback.enable` defines a `callback!` macro method into a specified class. The callback! method enables the class to use the callback features.
-
-```crystal
-require "callback"
-
-Callback.enable Reference
-
-class MyClass
-  callback!
-end
-```
-
-You can also limit the scope.
+`Callback.callback!` enables a class to use the callback features.
 
 ```crystal
 require "callback"
 
 class MyClass
-  Callback.enable
-  callback!
-end
-
-class AnotherClass
-  callback! # raises a compile error
+  Callback.callback!
 end
 ```
