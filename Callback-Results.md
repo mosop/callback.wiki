@@ -1,11 +1,8 @@
 run_callbacks_for_* returns a result value returned from a yielded block.
 
 ```crystal
-require "callback"
-Callback.enable Reference
-
 class Record
-  callback!
+  Callback.enable
   define_callback_group :save
 
   def save
@@ -21,11 +18,8 @@ Record.new.save # => ":)"
 run_callbacks_for_* also stores all values returned from callbacks.
 
 ```crystal
-require "callback"
-Callback.enable Reference
-
 class Record
-  callback!
+  Callback.enable
   define_callback_group :validate, proc_type: Proc(Bool)
 
   getter name : String
