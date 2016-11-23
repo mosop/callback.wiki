@@ -4,6 +4,6 @@
 require "callback"
 
 class MyClass
-  Callback.callback!
+  Callback.enable
 end
 ```
