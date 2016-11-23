@@ -12,11 +12,8 @@ An appender is one of:
 The names mean phases. The phases indicate when appended callbacks are invoked in T#run_callbacks. For more information about the phases, see [[Running Callbacks]].
 
 ```crystal
-require "callback"
-Callback.enable Reference
-
 class Record
-  callback!
+  Callback.enable
   define_callback_group :save
 
   before_save ->(o : Record) {
@@ -31,11 +28,8 @@ end
 You can also pass blocks to appenders instead procs. You can omit variables from an argument list. And you can leave out a return value if a result type of a callback is Nil.
 
 ```crystal
-require "callback"
-Callback.enable Reference
-
 class Record
-  callback!
+  Callback.enable
   define_callback_group :save
 
   before_save do |o|
