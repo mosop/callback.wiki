@@ -8,11 +8,8 @@ T#run_callbacks_for* yields a passed block with invoking callbacks. Yielding a b
 1. after
  
 ```crystal
-require "callback"
-Callback.enable Reference
-
 class Record
-  callback!
+  Callback.enable
   define_callback_group :save
 
   before_save do
@@ -58,11 +55,8 @@ after
 You can access a T instance by the first argument in callbacks.
 
 ```crystal
-require "callback"
-Callback.enable Reference
-
 class Record
-  callback!
+  Callback.enable
   define_callback_group :save
 
   before_save do |o|
