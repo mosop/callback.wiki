@@ -1,6 +1,4 @@
-[WIP]
-
-run_callbacks returns a result value returned from a yielded block.
+run_callbacks_for_* returns a result value returned from a yielded block.
 
 ```crystal
 require "callback"
