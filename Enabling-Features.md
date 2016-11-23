@@ -18,7 +18,7 @@ You can also limit the scope.
 require "callback"
 
 class MyClass
-  Callback.enable MyClass
+  Callback.enable
   callback!
 end
 
