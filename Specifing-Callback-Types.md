@@ -1,9 +1,38 @@
 Each callback group has a callback type. A callback type is Proc(T, Nil) as default. T is a class that defines a corresponding callback group.
 
-To specify a custom type, use the `proc_type` argument:
+To specify a custom type, use the `proc_type` argument.
 
 ```crystal
-define_callback_group :group, proc_type: Proc(Int32, String)
+require "callback"
+Callback.enable Reference
+
+class AgeOfMajority
+  define_callback_group :check, proc_type: Proc(Int32, String)
+
+  on_group :smiley do |o, i|
+    i >= o.age ? ":)" : ":P"
+  end
+
+  getter age : Int32
+
+  def initialize(@age)
+  end
+end
+
+aom = AgeOfMajority.new(18)
+aom.run_callbacks_for_check(25) do |results|
+  puts results[:smiley]
+end
+aom.run_callbacks_for_check(15) do |results|
+  puts results[:smiley]
+end
 ```
 
-This defines a callback type as Proc(T, Int32, String). The first type is always T.
+This prints:
+
+```crystal
+:)
+:P
+```
+
+Node: The first type of a callback is always T.
