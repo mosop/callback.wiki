@@ -3,11 +3,8 @@ Each callback group has a callback type. A callback type is Proc(T, Nil) as defa
 To specify a custom type, use the `proc_type` argument.
 
 ```crystal
-require "callback"
-Callback.enable Reference
-
 class AgeOfMajority
-  callback!
+  Callback.enable
   define_callback_group :check, proc_type: Proc(Int32, String)
 
   on_check :smiley do |o, i|
