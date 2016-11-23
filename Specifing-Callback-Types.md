@@ -30,7 +30,7 @@ end
 
 This prints:
 
-```crystal
+```
 :)
 :P
 ```
