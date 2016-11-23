@@ -7,6 +7,7 @@ require "callback"
 Callback.enable Reference
 
 class AgeOfMajority
+  enable!
   define_callback_group :check, proc_type: Proc(Int32, String)
 
   on_group :smiley do |o, i|
