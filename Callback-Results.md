@@ -11,7 +11,7 @@ class Record
   define_callback_group :save
 
   def save
-    run_callbacks :save do
+    run_callbacks_for_save do
       ":)"
     end
   end
