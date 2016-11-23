@@ -18,7 +18,7 @@ end
 Record.new.save # => ":)"
 ```
 
-run_callbacks also stores all values returned from callbacks.
+run_callbacks_for_* also stores all values returned from callbacks.
 
 ```crystal
 require "callback"
