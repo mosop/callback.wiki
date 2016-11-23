@@ -1,7 +1,13 @@
 Passing the `:namespace` argument to Callback.enable, you can use the callback features in your own namespace.
 
 ```crystal
-class MyClass < ClassUsingManyNames
+class ClassAlreadyUsingNames
+  def self.define_callback_group
+    #...
+  end
+end
+
+class MyClass < ClassAlreadyUsingNames
   Callback.enable namespace: "my"
   define_my_callback_group :group
 
