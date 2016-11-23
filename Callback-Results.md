@@ -1,18 +1,18 @@
 run_callbacks_for_* returns a result value returned from a yielded block.
 
 ```crystal
-class Record
+class Smile
   Callback.enable
-  define_callback_group :save
+  define_callback_group :smile
 
-  def save
-    run_callbacks_for_save do
+  def smile
+    run_callbacks_for_smile do
       ":)"
     end
   end
 end
 
-Record.new.save # => ":)"
+Record.new.smile # => ":)"
 ```
 
 run_callbacks_for_* also stores all values returned from callbacks.
