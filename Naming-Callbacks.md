@@ -1,3 +1,5 @@
+You can name a callback for getting it later.
+
 ```crystal
 require "callback"
 Callback.enable Reference
