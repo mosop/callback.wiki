@@ -38,13 +38,13 @@ class Record
 
   def validate
     run_callbacks_for_validate do |results|
-      results.values.all? ? ":)" : ":P"
+      results.values.all?
     end
   end
 end
 
 rec = Record.new(name: "mosop")
-rec.validate # => ":P"
+rec.validate # => false
 results = rec.callback_results_for_validate
 results.values # => [true, false]
 results[:mosop?] # => true
