@@ -1,7 +1,7 @@
 * [[Enabling Features]]
 * [[Defining Callback Groups]]
 * [[Appending Callbacks]]
-* [[Naming Callbacks]]
+* [[Getting Named Callbacks]]
 * [[Running Callbacks]]
 * [[Specifying Callback Types]]
 * [[Callback Results]]
