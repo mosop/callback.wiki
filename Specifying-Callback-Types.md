@@ -1,4 +1,4 @@
-Each callback group has a callback type. A callback type is Proc(T, Nil) as default. T is a class that defines a callback group where a callback is in.
+Each callback group has a callback type. A callback type is Proc(T, Nil) as default. T is a class that defines a callback group where a callback appended.
 
 To specify a custom type, use the `proc_type` argument.
 
