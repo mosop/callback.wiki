@@ -1,4 +1,4 @@
-`Callback.enable` enables a class to use the callback features.
+`Callback.enable` enables a class to use this library's features.
 
 ```crystal
 require "callback"
