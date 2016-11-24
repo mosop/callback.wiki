@@ -1,4 +1,4 @@
-run_callbacks_for_* returns a result value returned from a yielded block.
+The run_callbacks_for_* method returns a result value returned from a yielded block.
 
 ```crystal
 class Smile
