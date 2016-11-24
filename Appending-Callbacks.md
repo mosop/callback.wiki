@@ -9,7 +9,7 @@ An appender is one of:
 * after
 * on
 
-The names mean phases. The phases indicate when appended callbacks are invoked in `run_callbacks_for*`. For more information about the phases, see [[Running Callbacks]].
+The names mean phases. The phases indicate when appended callbacks are invoked in `run_callbacks_for_*`. For more information about the phases, see [[Running Callbacks]].
 
 The default type of a callback is Proc(T, Nil). For more information callback types, see [[Specifying Callback Types]].
 
