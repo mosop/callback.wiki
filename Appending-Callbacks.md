@@ -9,7 +9,7 @@ An appender is one of:
 * after
 * on
 
-The names mean phases. The phases indicate when appended callbacks are invoked in T#run_callbacks. For more information about the phases, see [[Running Callbacks]].
+The names mean phases. The phases indicate when appended callbacks are invoked in T#run_callbacks_for*. For more information about the phases, see [[Running Callbacks]].
 
 ```crystal
 class Record
