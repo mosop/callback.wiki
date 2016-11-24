@@ -1,4 +1,4 @@
-Passing the `:namespace` argument to the Callback.enable method, you can use the callback features in your own namespace.
+Passing the `:namespace` argument to the Callback.enable method, you can use the library's features in your own namespace.
 
 ```crystal
 class Conflictive
