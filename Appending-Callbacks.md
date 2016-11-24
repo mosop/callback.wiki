@@ -1,4 +1,4 @@
-A callback is a Proc object and invoked in the `T#run_callbacks_for_*` method. To set a callback  to be invoked, append the callback into a callback group using *appenders*.
+A callback is a Proc object and invoked in the `run_callbacks_for_*` method. To set a callback  to be invoked, append the callback into a callback group using *appenders*.
 
 An appender is a method for appending callbacks to callback groups.
 
@@ -9,7 +9,7 @@ An appender is one of:
 * after
 * on
 
-The names mean phases. The phases indicate when appended callbacks are invoked in T#run_callbacks_for*. For more information about the phases, see [[Running Callbacks]].
+The names mean phases. The phases indicate when appended callbacks are invoked in `run_callbacks_for*`. For more information about the phases, see [[Running Callbacks]].
 
 The default type of a callback is Proc(T, Nil). For more information callback types, see [[Specifying Callback Types]].
 
