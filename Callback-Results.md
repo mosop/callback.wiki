@@ -15,7 +15,7 @@ end
 Record.new.smile # => ":)"
 ```
 
-run_callbacks_for_* also stores all values returned from callbacks.
+run_callbacks_for_* also stores all values returned from callbacks. You can access the returned values by the first argument of a block passed to run_callbacks_for_* or the callback_results_for_* method.
 
 ```crystal
 class Record
