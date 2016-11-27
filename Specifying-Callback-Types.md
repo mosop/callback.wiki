@@ -33,4 +33,4 @@ This prints:
 :P
 ```
 
-Node: The first type of a callback is always T.
+Note: The first type of a callback is always T.
