@@ -6,5 +6,5 @@
 * [[Specifying Callback Types]]
 * [[Callback Results]]
 * [[Inheriting Callbacks]]
-* [[Creating Group Instances]]
+* [[Using Dynamic Groups]]
 * [[Namespacing]]
