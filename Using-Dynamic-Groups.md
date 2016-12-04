@@ -10,11 +10,11 @@ class Emitter
   end
 end
 
-group = Emitter.new_callback_group_for_event
-Emitter.on_event group: group do
+emitter = Emitter.new
+emitter.on_event do
   puts "dynamic"
 end
-group.run Emitter.new
+emitter.run_callbacks_for_event {}
 ```
 
 This prints:
