@@ -33,4 +33,4 @@ This prints:
 :P
 ```
 
-Note: The first type of a callback is always T.
+Note: The first argument's type is always T.
