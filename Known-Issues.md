@@ -1,0 +1,1 @@
+* Currently, generic classes are not supported for defining callback groups.
