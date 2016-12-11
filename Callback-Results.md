@@ -15,7 +15,7 @@ end
 Record.new.smile # => ":)"
 ```
 
-run_callbacks_for_* also stores all values returned from callbacks. You can access the returned values by the first argument of a block passed to run_callbacks_for_* or the callback_results_for_* method.
+run_callbacks_for_* also stores all values returned from callbacks. You can access the returned values by the first argument of a block passed to run_callbacks_for_* or the callback_results_for_* method. You can name a callback for getting its result by the name.
 
 ```crystal
 class Record
@@ -49,4 +49,3 @@ results = rec.callback_results_for_validate
 results.values # => [true, false]
 results[:mosop?] # => true
 ```
-
