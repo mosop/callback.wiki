@@ -1,4 +1,4 @@
-Callbacks are inherited by subclasses.
+Subclasses can inherit callbacks by inherit_callback_group.
 
 ```crystal
 class Super
@@ -11,6 +11,8 @@ class Super
 end
 
 class Sub < Super
+  inherit_callback_group :super
+
   before_super do
     "super in sub"
   end
