@@ -3,7 +3,7 @@ The run_callbacks_for_* method yields a given block with invoking callbacks. Cal
 1. before
 1. around
 1. on
-1. yield (on calling a given block)
+1. calling a given block
 1. around
 1. after
  
