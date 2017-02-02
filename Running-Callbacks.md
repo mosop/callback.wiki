@@ -1,4 +1,4 @@
-The run_callbacks_for_* method yields a passed block with invoking callbacks. Yielding a block and invoking callbacks are processed in the following phase order:
+The run_callbacks_for_* method yields a given block with invoking callbacks. Calling a given block and invoking callbacks are processed in the following phase order:
 
 1. before
 1. around
